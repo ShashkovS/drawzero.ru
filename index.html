@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0; url=https://drawzero.org/ru/">
+<link rel="canonical" href="https://drawzero.org/ru/">
+<script>
+  (function () {
+    var p = location.pathname.replace(/^\/+/, '');
+    var u = 'https://drawzero.org/ru/' + p;
+    if (!u.endsWith('/') && !p.includes('.')) { u += '/'; } // опционально — слэши для каталожных ссылок
+    location.replace(u + location.search + location.hash);
+  })();
+</script>
